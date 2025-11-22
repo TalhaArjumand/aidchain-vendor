@@ -1,0 +1,11 @@
+{
+  "date": "2025-11-22",
+  "pair": "vendor+api",
+  "focus": "UI bug fixes/refactor/perf cleanup",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}
