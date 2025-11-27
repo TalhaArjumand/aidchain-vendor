@@ -1,0 +1,11 @@
+{
+  "date": "2025-11-27",
+  "pair": "vendor+api",
+  "focus": "Payment settlement async flow integration",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}
