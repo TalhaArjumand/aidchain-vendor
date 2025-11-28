@@ -11,3 +11,4 @@ date,focus,case_file,note_file
 2025-11-25,"Payment/auth validation + failure handling",tests/nonprod/vendor_app/cases/2025-11-25.json,docs/nonprod/vendor_app/daily/2025-11-25.md
 2025-11-26,"Orders/claims/wallet data consistency updates",tests/nonprod/vendor_app/cases/2025-11-26.json,docs/nonprod/vendor_app/daily/2025-11-26.md
 2025-11-27,"Payment settlement async flow integration",tests/nonprod/vendor_app/cases/2025-11-27.json,docs/nonprod/vendor_app/daily/2025-11-27.md
+2025-11-28,"Vendor Flutter tests + API checks",tests/nonprod/vendor_app/cases/2025-11-28.json,docs/nonprod/vendor_app/daily/2025-11-28.md
