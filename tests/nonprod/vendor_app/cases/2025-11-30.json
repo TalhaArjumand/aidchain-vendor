@@ -1,0 +1,11 @@
+{
+  "date": "2025-11-30",
+  "pair": "vendor+api",
+  "focus": "Vendor docs/build config updates",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}
