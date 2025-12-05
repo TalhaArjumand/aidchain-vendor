@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-05",
+  "pair": "vendor+api",
+  "focus": "Vendor Flutter tests + API checks",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}
