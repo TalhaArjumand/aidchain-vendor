@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-09",
+  "pair": "vendor+api",
+  "focus": "Payment/auth validation + failure handling",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}
