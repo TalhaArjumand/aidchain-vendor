@@ -1,0 +1,11 @@
+{
+  "date": "2025-12-10",
+  "pair": "vendor+api",
+  "focus": "Orders/claims/wallet data consistency updates",
+  "repo": "aidchain-vendor",
+  "verification": [
+    "fixture schema check",
+    "manifest single-entry check",
+    "non-production-only diff check"
+  ]
+}

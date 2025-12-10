@@ -23,3 +23,4 @@ date,focus,case_file,note_file
 2025-12-07,"Vendor docs/build config updates",tests/nonprod/vendor_app/cases/2025-12-07.json,docs/nonprod/vendor_app/daily/2025-12-07.md
 2025-12-08,"Vendor onboarding/store setup linked to API",tests/nonprod/vendor_app/cases/2025-12-08.json,docs/nonprod/vendor_app/daily/2025-12-08.md
 2025-12-09,"Payment/auth validation + failure handling",tests/nonprod/vendor_app/cases/2025-12-09.json,docs/nonprod/vendor_app/daily/2025-12-09.md
+2025-12-10,"Orders/claims/wallet data consistency updates",tests/nonprod/vendor_app/cases/2025-12-10.json,docs/nonprod/vendor_app/daily/2025-12-10.md
