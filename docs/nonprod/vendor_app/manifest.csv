@@ -29,3 +29,4 @@ date,focus,case_file,note_file
 2025-12-13,"UI bug fixes/refactor/perf cleanup",tests/nonprod/vendor_app/cases/2025-12-13.json,docs/nonprod/vendor_app/daily/2025-12-13.md
 2025-12-14,"Vendor docs/build config updates",tests/nonprod/vendor_app/cases/2025-12-14.json,docs/nonprod/vendor_app/daily/2025-12-14.md
 2025-12-15,"Vendor onboarding/store setup linked to API",tests/nonprod/vendor_app/cases/2025-12-15.json,docs/nonprod/vendor_app/daily/2025-12-15.md
+2025-12-16,"Payment/auth validation + failure handling",tests/nonprod/vendor_app/cases/2025-12-16.json,docs/nonprod/vendor_app/daily/2025-12-16.md
