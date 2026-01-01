@@ -45,3 +45,4 @@ date,focus,case_file,note_file
 2025-12-29,"Vendor onboarding/store setup linked to API",tests/nonprod/vendor_app/cases/2025-12-29.json,docs/nonprod/vendor_app/daily/2025-12-29.md
 2025-12-30,"Payment/auth validation + failure handling",tests/nonprod/vendor_app/cases/2025-12-30.json,docs/nonprod/vendor_app/daily/2025-12-30.md
 2025-12-31,"Orders/claims/wallet data consistency updates",tests/nonprod/vendor_app/cases/2025-12-31.json,docs/nonprod/vendor_app/daily/2025-12-31.md
+2026-01-01,"Payment settlement async flow integration",tests/nonprod/vendor_app/cases/2026-01-01.json,docs/nonprod/vendor_app/daily/2026-01-01.md
