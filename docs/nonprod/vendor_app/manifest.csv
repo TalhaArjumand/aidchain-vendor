@@ -49,3 +49,4 @@ date,focus,case_file,note_file
 2026-01-02,"Vendor Flutter tests + API checks",tests/nonprod/vendor_app/cases/2026-01-02.json,docs/nonprod/vendor_app/daily/2026-01-02.md
 2026-01-03,"UI bug fixes/refactor/perf cleanup",tests/nonprod/vendor_app/cases/2026-01-03.json,docs/nonprod/vendor_app/daily/2026-01-03.md
 2026-01-04,"Vendor docs/build config updates",tests/nonprod/vendor_app/cases/2026-01-04.json,docs/nonprod/vendor_app/daily/2026-01-04.md
+2026-01-05,"Vendor onboarding/store setup linked to API",tests/nonprod/vendor_app/cases/2026-01-05.json,docs/nonprod/vendor_app/daily/2026-01-05.md
