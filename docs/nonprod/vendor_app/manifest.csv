@@ -51,3 +51,4 @@ date,focus,case_file,note_file
 2026-01-04,"Vendor docs/build config updates",tests/nonprod/vendor_app/cases/2026-01-04.json,docs/nonprod/vendor_app/daily/2026-01-04.md
 2026-01-05,"Vendor onboarding/store setup linked to API",tests/nonprod/vendor_app/cases/2026-01-05.json,docs/nonprod/vendor_app/daily/2026-01-05.md
 2026-01-06,"Payment/auth validation + failure handling",tests/nonprod/vendor_app/cases/2026-01-06.json,docs/nonprod/vendor_app/daily/2026-01-06.md
+2026-01-07,"Orders/claims/wallet data consistency updates",tests/nonprod/vendor_app/cases/2026-01-07.json,docs/nonprod/vendor_app/daily/2026-01-07.md
